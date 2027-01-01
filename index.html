@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Our Little Universe</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Lato:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<form id="gate"><h1>Our Little Universe</h1><label>Username<input id="u" autocomplete="username"></label><label>Password<span class="pw"><input id="p" type="password" autocomplete="current-password"><button type="button" id="eye">Show</button></span></label><button>Open our universe</button><p id="err" role="alert"></p></form>
+<main id="app" hidden><div id="book"></div>
+<nav><button id="prev">Back</button><div><span id="num"></span><progress id="bar" max="100" value="0"></progress></div><button id="next">Next</button></nav>
+<div id="player"><span id="song">No music added yet</span><button id="mprev" aria-label="Previous track">⏮</button><button id="play">Play</button><button id="mnext" aria-label="Next track">⏭</button><button id="mute">Mute</button><input id="vol" type="range" min="0" max="1" step=".05" value=".6" aria-label="Volume"></div></main>
+<dialog id="viewer"><img alt=""><button>Close</button></dialog>
+<script src="content.js"></script><script src="js/app.js"></script></body></html>
